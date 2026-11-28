@@ -1,0 +1,7 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+:root { --bg:#faf6ea; --surface:#fffdf6; --ink:#1d2b24; --muted:#6b7a70; --accent:#1f6b4f; --line:#e4dcc3; }
+.dark { --bg:#0e1714; --surface:#16231e; --ink:#ecd9a3; --muted:#9aa89f; --accent:#d4af5f; --line:#27382f; }
+html,body,#root { height:100%; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:system-ui,-apple-system,"Segoe UI",sans-serif; -webkit-tap-highlight-color:transparent; overscroll-behavior:none; }
+.ar { font-family:"Geeza Pro","Traditional Arabic","Noto Naskh Arabic","Amiri",serif; }
+.safe-t { padding-top:env(safe-area-inset-top); } .safe-b { padding-bottom:env(safe-area-inset-bottom); }
